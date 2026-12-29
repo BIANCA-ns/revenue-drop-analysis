@@ -1,0 +1,121 @@
+product_id,category,list_price
+P0001,Lighting,38.99
+P0002,Lighting,46.99
+P0003,Lighting,50.99
+P0004,LIGHTING,53.99
+P0005,Lighting,55.99
+P0006,Lighting,60.99
+P0007,Lighting,82.99
+P0008,Lighting,85.99
+P0009,Lighting,119.99
+P0010,Lighting,120.99
+P0011,Lighting,121.99
+P0012,Lighting,121.99
+P0013,Lighting,121.99
+P0014,Lighting,129.99
+P0015,Lighting,132.99
+P0016,Lighting,143.99
+P0017,Lighting,145.99
+P0018,Lighting,157.99
+P0019,Lighting,165.99
+P0020,Lighting,253.99
+P0021,Rugs & Textiles,37.99
+P0022,Rugs & Textiles,38.99
+P0023,Rugs & Textiles,48.99
+P0024,Rugs & Textiles,51.99
+P0025,Rugs & Textiles,56.99
+P0026,Rugs & Textiles,56.99
+P0027,Rugs & Textiles,58.99
+P0028,rugs & textiles,61.99
+P0029,Rugs & Textiles,71.99
+P0030,Rugs & Textiles,80.99
+P0031,Rugs & Textiles,104.99
+P0032,Rugs & Textiles,110.99
+P0033,Rugs & Textiles,129.99
+P0034,Rugs & Textiles,220.99
+P0035,Rugs & Textiles,226.99
+P0036,Rugs & Textiles,237.99
+P0037,Rugs & Textiles,278.99
+P0038,Rugs & Textiles,282.99
+P0039,Rugs & Textiles,284.99
+P0040,Rugs & Textiles,290.99
+P0041,Wall Decor,26.99
+P0042,Wall Decor,28.99
+P0043,Wall Decor,32.99
+P0044,Wall Decor,34.99
+P0045,Wall Decor,35.99
+P0046,Wall Decor,40.99
+P0047,Wall Decor,46.99
+P0048,Wall Decor,50.99
+P0049,Wall Decor,52.99
+P0050,Wall Decor,71.99
+P0051,Wall Decor,71.99
+P0052,Wall Decor,77.99
+P0053,Wall Decor,79.99
+P0054,Wall Decor,84.99
+P0055,Wall Decor,95.99
+P0056,Wall Decor,97.99
+P0057,Wall Decor,118.99
+P0058,Wall Decor,139.99
+P0059,Wall Decor,155.99
+P0060,Wall Decor,160.99
+P0061,Candles & Fragrance,15.99
+P0062,Candles & Fragrance,15.99
+P0063,Candles & Fragrance,16.99
+P0064,Candles & Fragrance,16.99
+P0065, Candles & Fragrance,18.99
+P0066,Candles & Fragrance,19.99
+P0067,Candles & Fragrance,19.99
+P0068,Candles & Fragrance,23.99
+P0069,Candles & Fragrance,23.99
+P0070,Candles & Fragrance,23.99
+P0071,Candles & Fragrance,23.99
+P0072,Candles & Fragrance,25.99
+P0073,Candles & Fragrance,28.99
+P0074,Candles & Fragrance,30.99
+P0075,Candles & Fragrance,31.99
+P0076,Candles & Fragrance,31.99
+P0077,Candles & Fragrance,32.99
+P0078,Candles & Fragrance,33.99
+P0079,Candles & Fragrance,37.99
+P0080,Candles & Fragrance,46.99
+P0081,Tabletop,11.99
+P0082,Tabletop,14.99
+P0083,Tabletop,14.99
+P0084,Tabletop,14.99
+P0085,Tabletop,15.99
+P0086,Tabletop,16.99
+P0087,Tabletop,17.99
+P0088,Tabletop,21.99
+P0089,Tabletop,21.99
+P0090,Tabletop,25.99
+P0091,Tabletop,31.99
+P0092,,31.99
+P0093,Tabletop,31.99
+P0094,Tabletop,32.99
+P0095,Tabletop,39.99
+P0096,Tabletop,55.99
+P0097,Tabletop,56.99
+P0098,Tabletop,56.99
+P0099,Tabletop,73.99
+P0100,Tabletop,87.99
+P0101,Accent Furniture,80.99
+P0102,Accent Furniture,81.99
+P0103,Accent Furniture,81.99
+P0104,Accent Furniture,83.99
+P0105,Accent Furniture,110.99
+P0106,Accent Furniture,124.99
+P0107,Accent Furniture,153.99
+P0108,Accent Furniture,157.99
+P0109,Accent Furniture,173.99
+P0110,Accent Furniture,176.99
+P0111,Accent Furniture,180.99
+P0112,Accent Furniture,182.99
+P0113,Accent Furniture,190.99
+P0114,Accent Furniture,228.99
+P0115,Accent Furniture,265.99
+P0116,Accent Furniture,283.99
+P0117,Accent Furniture,290.99
+P0118,Accent Furniture,292.99
+P0119,Accent Furniture,325.99
+P0120,Accent Furniture,398.99
