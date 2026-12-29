@@ -2,7 +2,9 @@
 
 A sales investigation for **Larkmont Home**, a fictional US home decor store. Built with **SQL (DuckDB) and Python**. The company data is synthetic; the market benchmark is real US Census data.
 
-![Dashboard page with candles that show revenue by month](project/images/dashboard-1-drop.png)
+**[Open the interactive dashboard](https://bianca-ns.github.io/revenue-drop-analysis/web/)**
+
+[![Dashboard page with candles that show revenue by month](project/images/dashboard-1-drop.png)](https://bianca-ns.github.io/revenue-drop-analysis/web/)
 
 **Question.** Net revenue fell from $1.2M in September 2025 to $1.1M in October. What changed, and where should the team look first?
 
@@ -22,6 +24,6 @@ A sales investigation for **Larkmont Home**, a fictional US home decor store. Bu
 ## Folders
 
 - `project/` has the analysis: SQL, Python, notebook, data, reports and images.
-- `web/` has the interactive dashboard. Download [`web/index.html`](web/index.html) and open it in a browser.
+- `web/` has the source of the [interactive dashboard](https://bianca-ns.github.io/revenue-drop-analysis/web/), a single HTML file.
 
 To rebuild everything, run the commands in [Run it](project/README.md#run-it) from inside `project/`.
